@@ -1,0 +1,6 @@
+{
+  "method": "slotcommit",
+  "dataset": "movi_c",
+  "step": 100000,
+  "sha256": "5a99c3c87d44c22aa4666a2f0d467d0f03ae7d589987d877c67da3391e3a8a10"
+}

@@ -1,0 +1,6 @@
+{
+  "method": "slotcommit",
+  "dataset": "ytvis",
+  "step": 100000,
+  "sha256": "76b5510bce4272a24016e1ab3301ad81ebcfc0b0119124677944da2780084a53"
+}
